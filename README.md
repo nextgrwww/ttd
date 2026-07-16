@@ -4,9 +4,6 @@
 A minimalist, self‑contained HTML dashboard that mimics the look and feel of an e‑ink display.  
 It helps you manage your daily tasks and appointments with a clean, distraction‑free interface — all data stays in your browser’s local storage.
 
-![Dashboard preview](screenshot.png)  
-*(Add a screenshot of the dashboard for a quick visual.)*
-
 ---
 
 ## ✨ Features
